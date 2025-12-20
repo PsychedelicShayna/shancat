@@ -16,8 +16,6 @@ displayed, either as a horizontal map of the entire file (akin to the greyscale
 images, but colored, and fully scaled to the horizontal width of the terminal,
 encoding type concentrations in areas of the file, rather than entropy).
 
-The list of information represented / encoded will be extnede dand expanded.
-
 This is not even the original ambition; originaly, I was going to create a utility
 called `shanless`,  this is merely an early prototype for a much more ambitious, stateful, pager-like file analysis TUI that focuses on entropy, byte distribution, byte categorization, statistical properties, with Vim motions, a mini-map and the ability to zoom until you start seeing, possibly horizontally, a color coded and color consistent hexdump.
 
