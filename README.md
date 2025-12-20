@@ -19,7 +19,7 @@ encoding type concentrations in areas of the file, rather than entropy).
 This is not even the original ambition; originaly, I was going to create a utility
 called `shanless`,  this is merely an early prototype for a much more ambitious, stateful, pager-like file analysis TUI that focuses on entropy, byte distribution, byte categorization, statistical properties, with Vim motions, a mini-map and the ability to zoom until you start seeing, possibly horizontally, a color coded and color consistent hexdump.
 
-More documentation is coming. This is still a work in progresss, but it is stable and functional as a useful, usable tool, assuming you're not using a POS terminal from the 90s.. well you can render it in ASCII if that's the case.. `-ag` so it's fineeeeee (: 
+More documentation is coming. This is still a work in progresss, but it is stable and functional as a useful, usable tool, assuming you're not using a POS terminal from the 90s.. well you can render it in ASCII if that's the case.. `-ac` so it's fineeeeee (: 
 
 ### Usage:
 
