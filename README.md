@@ -1,4 +1,4 @@
-# shancat - Shannon Entropy Visualizer for TrueColor Terminals (and legacy\*)
+# shancat - Shannon Entropy vis for Terminals
 
 Imagine you're reading a very captivating README, for a very captivating util
 that will very much captivate you once I captivate my screen and captivate
