@@ -1,19 +1,27 @@
-# shancat - Terminal Shannon Entropy Cat
+# shancat - Shannon Entropy 'Cat'
 
-Brief TL;DR - Displays Shannon entropy graphically using color to encode some
-information, the list of which will be extended. This is an early prototype for
-a much more ambitious, stateful, pager-like file analysis TUI that focuses on
-entropy, byte distribution, byte categorization, statistical properties, with
-Vim motions, a mini-map and the ability to zoom until you start seeing, possibly
-horizontally, a color coded and color consistent hexdump.
+A Shannon Entropy visualization utility for the terminal, to assist in reverse engineering, forensics, file identification, or just.. if you like pretty colors :)
 
-This ambitious project I dub `shanless`; `shancat` shall walk, so `shaless` shall run!
+The core idea here is to make use of truecolor support in terminals so that color
+becomes an entirely new, or rather, become various entirely new dimensions through
+which data can be represented. At the moment I am merely encoding entropy density
+through a blue -> red gradient transition, but I intend on extending upon that,
+by encoding additional information such as the concentration of different types
+of bytes (control, printable, alphanumeric, whitespace, graphemes, etc) into the
+color as well.
 
-.. well and it's also just outright useful as its own use case, where interactivity
-is not desired, and you simply want to view the entropy of a file.
+Byte distribution is also missing, only entropy is shown graphically. I want to
+reserve an area at the top of the screen, optionally, where byte distribution is
+displayed, either as a horizontal map of the entire file (akin to the greyscale
+images, but colored, and fully scaled to the horizontal width of the terminal,
+encoding type concentrations in areas of the file, rather than entropy).
 
-More documentation is coming, this is a WIP, but is stable and functional enough to 
-be used as a proper tool.
+The list of information represented / encoded will be extnede dand expanded.
+
+This is not even the original ambition; originaly, I was going to create a utility
+called `shanless`,  this is merely an early prototype for a much more ambitious, stateful, pager-like file analysis TUI that focuses on entropy, byte distribution, byte categorization, statistical properties, with Vim motions, a mini-map and the ability to zoom until you start seeing, possibly horizontally, a color coded and color consistent hexdump.
+
+More documentation is coming. This is still a work in progresss, but it is stable and functional as a useful, usable tool, assuming you're not using a POS terminal from the 90s.. well you can render it in ASCII if that's the case.. `-ag` so it's fineeeeee (: 
 
 ### Usage:
 
